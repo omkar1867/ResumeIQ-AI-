@@ -1,0 +1,29 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgMask" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0F172A"/>
+      <stop offset="1" stop-color="#1E293B"/>
+    </linearGradient>
+    <linearGradient id="mBar1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#60A5FA"/>
+    </linearGradient>
+    <linearGradient id="mBar2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+  </defs>
+  <!-- Full-bleed background for safe Android maskable cropping -->
+  <rect width="512" height="512" fill="url(#bgMask)"/>
+  <circle cx="256" cy="256" r="228" fill="none" stroke="#2563EB" stroke-opacity="0.22" stroke-width="8"/>
+  <!-- Centered emblem scaled inside 66% central safe zone -->
+  <g transform="translate(88, 88) scale(0.65625)">
+    <path d="M156 108H298L374 184V386C374 398.15 364.15 408 352 408H156C143.85 408 134 398.15 134 386V130C134 117.85 143.85 108 156 108Z" fill="#0B1120" stroke="#FFFFFF" stroke-width="24" stroke-linejoin="round"/>
+    <path d="M294 108V172C294 180.837 301.163 188 310 188H374" stroke="#FFFFFF" stroke-width="22" stroke-linejoin="round"/>
+    <rect x="184" y="230" width="144" height="30" rx="15" fill="url(#mBar1)"/>
+    <rect x="184" y="286" width="110" height="30" rx="15" fill="url(#mBar2)"/>
+    <rect x="184" y="344" width="76" height="24" rx="12" fill="#64748B"/>
+    <circle cx="316" cy="346" r="28" fill="#2563EB"/>
+    <path d="M304 346L312 354L329 337" stroke="#FFFFFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
